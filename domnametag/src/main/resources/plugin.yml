@@ -1,0 +1,15 @@
+name: DomNametag
+version: '0.1.0'
+main: net.domcraft.domnametag.DomNametag
+api-version: '1.21'
+author: Nyapico_
+description: ネームタグの非表示状態を共有 MySQL で同期します。
+commands:
+  nametag:
+    description: ネームタグの非表示を管理します。
+    usage: /nametag <hide 名前|show 名前|list|reload>
+    permission: domnametag.admin
+permissions:
+  domnametag.admin:
+    description: ネームタグの非表示を管理できます。
+    default: op

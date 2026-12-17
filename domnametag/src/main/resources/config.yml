@@ -1,0 +1,21 @@
+# hub / Main / Sigen で同じデータベースとテーブルを指定してください。
+# 配置時に CookingPlugin の資格情報を username / password に書き写してください。
+database:
+  host: localhost
+  port: 3306
+  database: minecraft
+  table: domnametag_hidden
+  username: CHANGE_ME
+  password: CHANGE_ME
+  useSSL: false
+  allowPublicKeyRetrieval: true
+  # JDBC 用の文字コード名です。utf8mb4 では接続できません。
+  characterEncoding: UTF-8
+  serverTimezone: Asia/Tokyo
+  connect-timeout-ms: 5000
+  socket-timeout-ms: 15000
+sync:
+  # 他サーバーの変更を読み込む間隔（秒、1 以上）。
+  poll-seconds: 5
+  # メインスコアボードを調整する間隔（tick、1 以上）。
+  reconcile-ticks: 40
